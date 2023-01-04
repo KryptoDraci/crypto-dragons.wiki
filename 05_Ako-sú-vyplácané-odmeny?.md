@@ -17,3 +17,7 @@ Po skončení každej epochy sa na základe počtu blokov vyprodukovaných nodom
 Odmeny, ktoré ste získali počas epochy, budú vyplatené na začiatku nasledujúcej epochy (1 celú epochu po získaní odmien). Tieto odmeny sa automaticky zahrnú do vášho delegovaného zostatku (a teda získate zložené výnosy z vašej delegácie!), takže nemusíte každú epochu ručne žiadať o svoje odmeny, aby ste ich mali zahrnuté. 
 
 Od momentu, keď prvýkrát delegujete svoje ADA, do momentu, keď dostanete prvú výplatu odmien, uplynie 15 až 20 dní vprípade, že nod bude vybraný na produkciu blokov. Potom budete každú epochu (5 dní) dostávať odmeny, ktoré boli získané vašími aktívnymi delegovanými prostriedkami z predchádzajúcich 2 epoch, v prípade, že nod bude produkovať bloky v danom období.
+
+[Späť: Ako investovať cez CryptoDragons [CDRAG] pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/04_Ako-investova%C5%A5-cez-CryptoDragons-%5BCDRAG%5D-pool%3F)  
+
+[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
