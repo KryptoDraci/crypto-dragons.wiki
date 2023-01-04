@@ -44,7 +44,7 @@ Verify that you have received your funds. Go to your wallet and check your balan
 
 Now you have ADA stored in your personal wallet, you can make transactions between different addresses, receive additional ADA as payment for services, or delegate it to earn rewards.
 
-### Step #5 - Delegate the ADA to the [CDRAG] CryptoDragons pool.
+### Step #5 - Delegate the ADA to the [[CDRAG] CryptoDragons pool](https://cexplorer.io/pool/pool1wehqlvg34f3cpn48fa93qhnfkmxf5v3lxk9ymzukrm3tgxq34z2).
 A deposit of 2 ADA is required to delegate a wallet. You can get this deposit back if you delegate your wallet. There will also be a transaction fee (approximately 0.17 ADA) for registering your wallet for deposit, which you will not get back. This fee will also be assessed whenever you decide to move your deposit to another pool.
 
 1. In your personal wallet, look for the Delegate option and search for [CDRAG] CryptoDragons in the list of available pools, 
