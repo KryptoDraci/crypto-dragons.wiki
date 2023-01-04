@@ -18,6 +18,6 @@ Rewards earned during an epoch will be paid out at the beginning of the next epo
 
 From the time you first delegate your ADA to the time you receive your first rewards payout will be 15 to 20 days if the nod is selected for block production. After that, every epoch (5 days) you will receive the rewards that were earned by your active delegated funds from the previous 2 epochs, in case the nod will produce blocks in that period.
 
-[Back: How to invest through the CryptoDragons [CDRAG] pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_04_How-to-invest-through-the-CryptoDragons-%5BCDRAG%5D-pool%3F)  
+[Previous: How to invest through the [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_04_How-to-invest-through-the-CryptoDragons-%5BCDRAG%5D-pool%3F)  
 
 [Home](https://github.com/KryptoDraci/crypto-dragons/wiki)
