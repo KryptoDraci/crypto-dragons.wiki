@@ -9,5 +9,3 @@ The above articles are for informational purposes only and are intended to provi
 [Next: What is Caradno and PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
 
 [Home](https://github.com/KryptoDraci/crypto-dragons/wiki)
-
-Translated with www.DeepL.com/Translator (free version)
