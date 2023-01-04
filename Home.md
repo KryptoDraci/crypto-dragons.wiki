@@ -3,3 +3,7 @@
 
 ## Rýchla navigácia
 - [01_DISCLAIMER](https://github.com/KryptoDraci/crypto-dragons/wiki/01_DISCLAIMER)
+- [02_Čo je to Cardano a PoS](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
+- [03_Prečo CryptoDragons pool](https://github.com/KryptoDraci/crypto-dragons/wiki/03_Pre%C4%8Do-%5BCDRAG%5D-CryptoDragons-pool%3F)
+- [04_Ako investovať cez CryptoDragons CDRAG pool](https://github.com/KryptoDraci/crypto-dragons/wiki/04_Ako-investova%C5%A5-cez-CryptoDragons-%5BCDRAG%5D-pool%3F)
+- [05_Ako sú vyplácané odmeny](https://github.com/KryptoDraci/crypto-dragons/wiki/05_Ako-s%C3%BA-vypl%C3%A1can%C3%A9-odmeny%3F)
