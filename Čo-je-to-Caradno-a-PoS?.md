@@ -9,3 +9,5 @@ Prvá generácia blockchain (ako napríklad Bitcoin) ponúkala decentralizované
 Cardano je postavené na prelomovom konsenzuálnom protokole PoS Ouroboros a prvom konsenzuálnom protokole blockchainu, ktorý bol vyvinutý na základe odborne recenzovaného výskumu. **Srdcom protokolu sú stake pooly, spoľahlivé serverové uzly (Nod) prevádzkované prevádzkovateľom stake poolu, na ktoré môžu držitelia ADA delegovať svoj podiel. Stake pooly sa používajú na zabezpečenie toho, aby sa na protokole mohol zúčastniť každý bez ohľadu na technické skúsenosti alebo dostupnosť na udržiavanie uzla v chode.**
 
 Viac informácii možete nájsť na [cardano.org](https://docs.cardano.org/) v anglickom jazyku.
+
+[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
