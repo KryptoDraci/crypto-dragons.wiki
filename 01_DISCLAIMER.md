@@ -6,6 +6,6 @@ Crypto Dragons pool nenesie žiadnu zodpovednosť za prípadné priame alebo nep
 
 Uvedené články sú informatívne a slúžia na orientáciu a pomoc v prípade, že sa rozhodnete investovať do technológii Cardano.
 
-[Ďalej>>](https://github.com/KryptoDraci/crypto-dragons/wiki/02)
+[Ďalej: Čo je to Caradno a PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
 
 [Domov](https://github.com/KryptoDraci/crypto-dragons/wiki)
