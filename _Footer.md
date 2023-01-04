@@ -1,1 +1,1 @@
-[Aktuálna cena ADA](https://www.coingecko.com/en/coins/cardano) | [CryptoDragons pool](https://cexplorer.io/pool/pool1wehqlvg34f3cpn48fa93qhnfkmxf5v3lxk9ymzukrm3tgxq34z2)
+[ADA price](https://www.coingecko.com/en/coins/cardano) | [CryptoDragons pool](https://cexplorer.io/pool/pool1wehqlvg34f3cpn48fa93qhnfkmxf5v3lxk9ymzukrm3tgxq34z2)
