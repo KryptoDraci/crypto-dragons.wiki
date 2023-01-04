@@ -10,5 +10,5 @@ Cardano is built on the groundbreaking Ouroboros PoS consensus protocol, and the
 
 More information can be found at [cardano.org](https://docs.cardano.org/) in English.
 
-[Next: Why [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/03_Pre%C4%8Do-%5BCDRAG%5D-CryptoDragons-pool%3F)  
-[Back: DISCLAIMER](https://github.com/KryptoDraci/crypto-dragons/wiki/01_DISCLAIMER)
+[Next: Why [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_03_Why-%5BCDRAG%5D-CryptoDragons-pool%3F)  
+[Back: DISCLAIMER](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_01_DISCLAIMER)
