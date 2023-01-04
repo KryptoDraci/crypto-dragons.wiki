@@ -4,4 +4,8 @@ Nody pravidelne udržiavame, upgradujeme a prevádzkujeme 24/7 bez ohľadu na to
 
 Ako rádoví občania, ktorí nemajú 100k EUR, ktoré by na šupu zainvestovali, začíname v malom a postupne, s pomocou našich známych a menších investćii, smerujeme k vybudovaniu konkurencie schopného poolu. Sme teda radi za akýkoľvek delegate.
 
+[Ďalej: xxxxxx](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
+
+[Späť: Čo je to Caradno a PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
+
 [Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
