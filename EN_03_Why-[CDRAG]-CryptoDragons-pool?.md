@@ -2,7 +2,7 @@ The CryptoDragons pool was created as a side project by enthusiasts at the time 
 
 We regularly maintain, upgrade and operate the nodes 24/7 regardless of whether they will produce blocks in a given epoch or will only be passively synchronized with the blockchain.
 
-As ordinary citizens who don't have 100k EUR to invest on the scrap, we are starting small and gradually, with the help of our friends and smaller investments, we are working towards building a competitive pool. So we are happy for any delegate.
+As ordinary citizens who don't have 100k EUR to invest right away, we are starting small and gradually, with the help of our friends and smaller investments, we are working towards building a competitive pool. So we are happy for any delegate.
 
 [Next: How to invest through the CryptoDragons [CDRAG] pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/04_Ako-investova%C5%A5-cez-CryptoDragons-%5BCDRAG%5D-pool%3F)  
 [Previous: What is Caradno and PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
