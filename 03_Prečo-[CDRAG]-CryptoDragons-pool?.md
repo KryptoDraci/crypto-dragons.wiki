@@ -7,4 +7,4 @@ Ako rádoví občania, ktorí nemajú 100k EUR, ktoré by na šupu zainvestovali
 [Ďalej: Ako investovať cez CryptoDragons [CDRAG] pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/04_Ako-investova%C5%A5-cez-CryptoDragons-%5BCDRAG%5D-pool%3F)  
 [Späť: Čo je to Caradno a PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
 
-[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
+[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki)
