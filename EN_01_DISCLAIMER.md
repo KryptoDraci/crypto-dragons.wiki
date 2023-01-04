@@ -6,6 +6,6 @@ Crypto Dragons pool shall not be liable for any direct or indirect damages, lost
 
 The above articles are for informational purposes only and are intended to provide guidance and assistance should you decide to invest in Cardano technology.
 
-[Next: What is Caradno and PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)
+[Next: What is Caradno and PoS?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_02_What-is-Caradno-and-PoS%3F)
 
 [Home](https://github.com/KryptoDraci/crypto-dragons/wiki)
