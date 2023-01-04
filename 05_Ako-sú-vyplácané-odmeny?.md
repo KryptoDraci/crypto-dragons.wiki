@@ -20,4 +20,4 @@ Od momentu, keď prvýkrát delegujete svoje ADA, do momentu, keď dostanete prv
 
 [Späť: Ako investovať cez CryptoDragons [CDRAG] pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/04_Ako-investova%C5%A5-cez-CryptoDragons-%5BCDRAG%5D-pool%3F)  
 
-[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
+[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki)
