@@ -1,0 +1,1 @@
+[Aktuálna cena ADA](https://www.coingecko.com/en/coins/cardano)
