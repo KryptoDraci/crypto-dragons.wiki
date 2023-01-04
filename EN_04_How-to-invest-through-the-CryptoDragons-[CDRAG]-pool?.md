@@ -53,6 +53,6 @@ Pool ID: pool1wehqlvg34f3cpn48fa93qhnfkmxf5v3lxk9ymzukrm3tgxq34z2
 3. You have just successfully delegated your ADA to the [CDRAG] CryptoDragons pool which you should see in your personal wallet within a few minutes.
 
 [Next: How are rewards paid?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_05_How-are-rewards-paid%3F)  
-[Back: Why [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_03_Why-%5BCDRAG%5D-CryptoDragons-pool%3F)  
+[Previous: Why [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/EN_03_Why-%5BCDRAG%5D-CryptoDragons-pool%3F)  
 
 [Home](https://github.com/KryptoDraci/crypto-dragons/wiki)
