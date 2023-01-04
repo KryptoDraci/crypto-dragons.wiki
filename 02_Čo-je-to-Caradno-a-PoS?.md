@@ -10,6 +10,7 @@ Cardano je postavené na prelomovom konsenzuálnom protokole PoS Ouroboros a prv
 
 Viac informácii možete nájsť na [cardano.org](https://docs.cardano.org/) v anglickom jazyku.
 
-[Ďalej: Prečo [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/03_Pre%C4%8Do-%5BCDRAG%5D-CryptoDragons-pool%3F)
+[Ďalej: Prečo [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/03_Pre%C4%8Do-%5BCDRAG%5D-CryptoDragons-pool%3F)  
+[Späť: DISCLAIMER](https://github.com/KryptoDraci/crypto-dragons/wiki/01_DISCLAIMER)
 
 [Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
