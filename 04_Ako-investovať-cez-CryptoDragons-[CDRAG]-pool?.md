@@ -52,6 +52,6 @@ Pool ID: pool1wehqlvg34f3cpn48fa93qhnfkmxf5v3lxk9ymzukrm3tgxq34z2
 2. Potvrďte delegovanie svojim heslom.
 3. Práve ste úspešne delegovali svoju ADA do poolu [CDRAG] CryptoDragons čo by ste do niekoľkých minút mali vidieť aj vo svojej osobnej peňaženke.
 
-[Ďalej: Ako sú vyplácané odmeny?](https://github.com/KryptoDraci/crypto-dragons/wiki/05_Ako-s%C3%BA-vypl%C3%A1can%C3%A9-odmeny%3F)
-
+[Ďalej: Ako sú vyplácané odmeny?](https://github.com/KryptoDraci/crypto-dragons/wiki/05_Ako-s%C3%BA-vypl%C3%A1can%C3%A9-odmeny%3F)  
+[Späť: Prečo [CDRAG] CryptoDragons pool?](https://github.com/KryptoDraci/crypto-dragons/wiki/02_%C4%8Co-je-to-Caradno-a-PoS%3F)  
 [Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
