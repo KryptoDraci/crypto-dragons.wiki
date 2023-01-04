@@ -5,3 +5,5 @@ Neposkytujeme žiadne investičné poradenstvo. Pred prijatím akéhokoľvek inv
 Crypto Dragons pool nenesie žiadnu zodpovednosť za prípadné priame alebo nepriame škody, ušlý zisk, straty alebo nároky na náhradu škôd vzniknutej používateľom v súvislosti s investovaním do Crypto Dragons poolu.
 
 Uvedené články sú informatívne a slúžia na orientáciu a pomoc v prípade, že sa rozhodnete investovať do technológii Cardano.
+
+[Domov](https://github.com/KryptoDraci/crypto-dragons/wiki/Vitajte-na-%5BCDRAG%5D-CryptoDragons-pool-wiki.)
